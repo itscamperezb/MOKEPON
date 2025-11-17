@@ -1,0 +1,120 @@
+@import url("https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+body {
+  font-family: "DynaPuff", system-ui;
+  background-color: #3674b5;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0px;
+  justify-content: center;
+  align-items: center;
+}
+
+.Mascotas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px;
+}
+
+.Mascotas img {
+  width: 120px;
+  height: 120px;
+  margin: 10px;
+}
+.hipodoge {
+  width: 150px;
+  height: 150px;
+}
+h1 {
+  color: white;
+}
+h2 {
+  color: white;
+}
+
+#boton-mascota {
+  font-family: "DynaPuff", system-ui;
+}
+
+.tarjeta-mokepon {
+  width: 250px;
+  height: 160px;
+  display: flex;
+  align-items: center;
+}
+#seleccionar-mascota {
+  background-color: #578fca;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+  width: 100vh;
+  border-radius: 25px;
+}
+label {
+  background-color: #a1e3f9;
+  padding: 10px;
+  margin: 10px;
+  color: white;
+  font-size: 20px;
+  border-radius: 15px;
+  height: 160px;
+  width: 160px;
+  font-family: "Roboto", sans-serif;
+}
+
+label:hover {
+  background-color: rgb(111, 109, 196);
+  cursor: pointer;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+button {
+  font-family: "DynaPuff", system-ui;
+  background-color: white;
+  color: blue;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 15px;
+  cursor: pointer;
+  border: 0;
+  font-family: "Roboto", sans-serif;
+}
+button:hover {
+  background-color: lightgray;
+}
+
+#seleccionar-ataque {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+  #seleccionar-mascota {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+  }
+}
