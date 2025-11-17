@@ -106,23 +106,22 @@ function combate() {
   if (ataqueJugador == ataqueEnemigo) {
     crearMensaje("EMPATE");
   } else if (ataqueJugador == "FUEGO" && ataqueEnemigo == "TIERRA") {
-    crearMensaje("GANASTE");
     vidasEnemigo--;
     spanVidasEnemigo.innerHTML = vidasEnemigo;
+    crearMensaje("GANASTE");
   } else if (ataqueJugador == "AGUA" && ataqueEnemigo == "FUEGO") {
-    crearMensaje("GANASTE");
     vidasEnemigo--;
     spanVidasEnemigo.innerHTML = vidasEnemigo;
+    crearMensaje("GANASTE");
   } else if (ataqueJugador == "TIERRA" && ataqueEnemigo == "AGUA") {
-    crearMensaje("GANASTE");
     vidasEnemigo--;
     spanVidasEnemigo.innerHTML = vidasEnemigo;
+    crearMensaje("GANASTE");
   } else {
-    crearMensaje("PERDISTE");
     vidasJugador--;
     spanVidasJugador.innerHTML = vidasJugador;
+    crearMensaje("PERDISTE");
   }
-
   revisarVidas(vidasJugador, vidasEnemigo);
 }
 
