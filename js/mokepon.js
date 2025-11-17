@@ -151,7 +151,7 @@ function crearMensaje(resultado) {
 
 function resultadoFinal(resultadoFinal) {
   let reinicio = document.getElementById("reiniciar");
-  reinicio.style.display = "block";
+  reinicio.style.display = "flex";
 
   let sectionMensajes = document.getElementById("mensajes");
   let parrafo = document.createElement("p");
