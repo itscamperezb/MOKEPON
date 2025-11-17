@@ -125,7 +125,7 @@ function combate() {
   revisarVidas(vidasJugador, vidasEnemigo);
 }
 
-function revisarVidas() {
+function revisarVidas(vidasJugador, vidasEnemigo) {
   if (vidasEnemigo == 0) {
     resultadoFinal("FELICIDADES, GANASTE EL JUEGO");
   } else if (vidasJugador == 0) {
@@ -135,8 +135,8 @@ function revisarVidas() {
 
 function crearMensaje(resultado) {
   let sectionMensajes = document.getElementById("resultado");
-  let ataqueJugador = document.getElementById("ataque-del-jugador");
-  let ataqueEnemigo = document.getElementById("ataque-del-enemigo");
+  let sectionAtaqueJugador = document.getElementById("ataque-del-jugador");
+  let sectionAtaqueEnemigo = document.getElementById("ataque-del-enemigo");
 
   let nuevoAtaqueDelJugador = document.createElement("p");
   let nuevoAtaqueDelEnemigo = document.createElement("p");
@@ -145,8 +145,8 @@ function crearMensaje(resultado) {
   nuevoAtaqueDelJugador.innerHTML = ataqueJugador;
   nuevoAtaqueDelEnemigo.innerHTML = ataqueEnemigo;
 
-  ataqueJugador.appendChild(nuevoAtaqueDelJugador);
-  ataqueEnemigo.appendChild(nuevoAtaqueDelEnemigo);
+  sectionAtaqueJugador.appendChild(nuevoAtaqueDelJugador);
+  sectionAtaqueEnemigo.appendChild(nuevoAtaqueDelEnemigo);
 }
 
 function resultadoFinal(resultadoFinal) {
