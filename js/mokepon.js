@@ -36,7 +36,7 @@ function seleccionarMascotaJugador() {
   sectionSeleccionarMascota.style.display = "none";
 
   let sectionSeleccionarAtaque = document.getElementById("seleccionar-ataque");
-  sectionSeleccionarAtaque.style.display = "block";
+  sectionSeleccionarAtaque.style.display = "flex";
 
   let inputHipodoge = document.getElementById("hipodoge");
   let inputCapipepo = document.getElementById("capipepo");
@@ -135,17 +135,19 @@ function revisarVidas() {
 }
 
 function crearMensaje(resultado) {
-  let sectionMensajes = document.getElementById("mensajes");
-  let parrafo = document.createElement("p");
+  let sectionMensajes = document.getElementById("resultado");
+  let ataqueJugador = document.getElementById("ataque-del-jugador");
+  let ataqueEnemigo = document.getElementById("ataque-del-enemigo");
 
-  parrafo.innerHTML =
-    "Tu mascota atacó con " +
-    ataqueJugador +
-    ", las mascota del enemigo atacó con " +
-    ataqueEnemigo +
-    ". " +
-    resultado;
-  sectionMensajes.appendChild(parrafo);
+  let nuevoAtaqueDelJugador = document.createElement("p");
+  let nuevoAtaqueDelEnemigo = document.createElement("p");
+
+  sectionMensajes.innerHTML = resultado;
+  nuevoAtaqueDelJugador.innerHTML = ataqueJugador;
+  nuevoAtaqueDelEnemigo.innerHTML = ataqueEnemigo;
+
+  ataqueJugador.appendChild(nuevoAtaqueDelJugador);
+  ataqueEnemigo.appendChild(nuevoAtaqueDelEnemigo);
 }
 
 function resultadoFinal(resultadoFinal) {
