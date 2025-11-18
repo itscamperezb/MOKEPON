@@ -1,28 +1,29 @@
+let sectionSeleccionarAtaque = document.getElementById("seleccionar-ataque");
+let sectionReinicio = document.getElementById("reiniciar");
+let botonMascotaJugador = document.getElementById("boton-mascota");
+let botonFuego = document.getElementById("boton-fuego");
+let botonAgua = document.getElementById("boton-agua");
+let botonTierra = document.getElementById("boton-tierra");
+let botonReiniciar = document.getElementById("boton-reiniciar");
+
 let ataqueJugador;
 let ataqueEnemigo;
 let vidasJugador = 3;
 let vidasEnemigo = 3;
 
 function iniciarJuego() {
-  let sectionSeleccionarAtaque = document.getElementById("seleccionar-ataque");
   sectionSeleccionarAtaque.style.display = "none";
 
-  let sectionReinicio = document.getElementById("reiniciar");
   sectionReinicio.style.display = "none";
 
-  let botonMascotaJugador = document.getElementById("boton-mascota");
   botonMascotaJugador.addEventListener("click", seleccionarMascotaJugador);
 
-  let botonFuego = document.getElementById("boton-fuego");
   botonFuego.addEventListener("click", ataqueFuego);
 
-  let botonAgua = document.getElementById("boton-agua");
   botonAgua.addEventListener("click", ataqueAgua);
 
-  let botonTierra = document.getElementById("boton-tierra");
   botonTierra.addEventListener("click", ataqueTierra);
 
-  let botonReiniciar = document.getElementById("boton-reiniciar");
   botonReiniciar.addEventListener("click", function () {
     location.reload();
   });
@@ -151,7 +152,7 @@ function crearMensaje(resultado) {
 
 function resultadoFinal(resultadoFinal) {
   let reinicio = document.getElementById("reiniciar");
-  reinicio.style.display = "flex";
+  reinicio.style.display = "block";
 
   let sectionMensajes = document.getElementById("mensajes");
   let parrafo = document.createElement("p");

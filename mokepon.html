@@ -13,30 +13,29 @@
       <h2>Elige tu mascota:</h2>
 
       <div class="Mascotas">
+        <input type="radio" name="mascota" id="hipodoge" />
         <label class="tarjeta-mokepon" for="hipodoge"
           ><p>Hipodoge</p>
           <img
             src="https://i.pinimg.com/736x/42/81/e5/4281e5520e6ffecbd01351a4c2f5c689.jpg"
-            alt="Hipodoge" />
-          <input type="radio" name="mascota" id="hipodoge"
-        /></label>
-
+            alt="Hipodoge"
+          />
+        </label>
+        <input type="radio" name="mascota" id="capipepo" />
         <label class="tarjeta-mokepon" for="capipepo"
           ><p>Capipepo</p>
           <img
             src="https://i.pinimg.com/1200x/f7/e4/11/f7e411b501d126519d55571348208575.jpg"
             alt="Hipodoge"
           />
-          <input type="radio" name="mascota" id="capipepo" />
         </label>
-
+        <input type="radio" name="mascota" id="ratigueya" />
         <label class="tarjeta-mokepon" for="ratigueya"
           ><p>Ratigueya</p>
           <img
             src="https://i.pinimg.com/1200x/37/1b/9d/371b9db419f921678ba63cd57e49b129.jpg"
             alt="Hipodoge"
           />
-          <input type="radio" name="mascota" id="ratigueya" />
         </label>
       </div>
       <button id="boton-mascota">Seleccionar</button>
@@ -61,15 +60,19 @@
         </section>
       </div>
 
-      <div>
-        <p>
-          Tu mascota <span id="mascota-jugador"></span> tiene
-          <span id="vidas-jugador">3</span> vidas
-        </p>
-        <p>
-          La mascota <span id="mascota-enemigo"></span> del enemigo tiene
-          <span id="vidas-enemigo">3</span> vidas
-        </p>
+      <div class="ataques">
+        <div>
+          <p id="vidas-jugador">3</p>
+          <p id="mascota-jugador"></p>
+          <p>Tu mascota tiene vidas</p>
+          <div id="ataque-del-jugador"></div>
+        </div>
+        <div>
+          <p id="vidas-enemigo">3</p>
+          <p id="mascota-enemigo"></p>
+          <p>La mascota del enemigo tiene vidas</p>
+          <div id="ataque-del-enemigo"></div>
+        </div>
       </div>
     </section>
 
