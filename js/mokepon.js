@@ -6,6 +6,23 @@ let botonAgua = document.getElementById("boton-agua");
 let botonTierra = document.getElementById("boton-tierra");
 let botonReiniciar = document.getElementById("boton-reiniciar");
 
+let sectionSeleccionarMascota = document.getElementById("seleccionar-mascota");
+let inputHipodoge = document.getElementById("hipodoge");
+let inputCapipepo = document.getElementById("capipepo");
+let inputRatigueya = document.getElementById("ratigueya");
+let spanMascotaJugador = document.getElementById("mascota-jugador");
+
+let spanMascotaEnemigo = document.getElementById("mascota-enemigo");
+
+let spanVidasJugador = document.getElementById("vidas-jugador");
+let spanVidasEnemigo = document.getElementById("vidas-enemigo");
+
+let sectionMensajes = document.getElementById("resultado");
+let sectionAtaqueJugador = document.getElementById("ataque-del-jugador");
+let sectionAtaqueEnemigo = document.getElementById("ataque-del-enemigo");
+
+let reinicio = document.getElementById("reiniciar");
+
 let ataqueJugador;
 let ataqueEnemigo;
 let vidasJugador = 3;
@@ -30,19 +47,9 @@ function iniciarJuego() {
 }
 
 function seleccionarMascotaJugador() {
-  let sectionSeleccionarMascota = document.getElementById(
-    "seleccionar-mascota"
-  );
-
   sectionSeleccionarMascota.style.display = "none";
 
-  let sectionSeleccionarAtaque = document.getElementById("seleccionar-ataque");
   sectionSeleccionarAtaque.style.display = "flex";
-
-  let inputHipodoge = document.getElementById("hipodoge");
-  let inputCapipepo = document.getElementById("capipepo");
-  let inputRatigueya = document.getElementById("ratigueya");
-  let spanMascotaJugador = document.getElementById("mascota-jugador");
 
   if (inputHipodoge.checked) {
     spanMascotaJugador.innerHTML = "Hipodoge";
@@ -60,7 +67,6 @@ function seleccionarMascotaJugador() {
 
 function seleccionarMascotaEnemigo() {
   let mascotaAleatoria = aleatorio(1, 3);
-  let spanMascotaEnemigo = document.getElementById("mascota-enemigo");
 
   if (mascotaAleatoria == 1) {
     spanMascotaEnemigo.innerHTML = "Hipodoge";
@@ -101,9 +107,6 @@ function ataqueAleatorioEnemigo() {
 }
 
 function combate() {
-  let spanVidasJugador = document.getElementById("vidas-jugador");
-  let spanVidasEnemigo = document.getElementById("vidas-enemigo");
-
   if (ataqueJugador == ataqueEnemigo) {
     crearMensaje("EMPATE");
   } else if (ataqueJugador == "FUEGO" && ataqueEnemigo == "TIERRA") {
@@ -135,10 +138,6 @@ function revisarVidas(vidasJugador, vidasEnemigo) {
 }
 
 function crearMensaje(resultado) {
-  let sectionMensajes = document.getElementById("resultado");
-  let sectionAtaqueJugador = document.getElementById("ataque-del-jugador");
-  let sectionAtaqueEnemigo = document.getElementById("ataque-del-enemigo");
-
   let nuevoAtaqueDelJugador = document.createElement("p");
   let nuevoAtaqueDelEnemigo = document.createElement("p");
 
@@ -151,10 +150,8 @@ function crearMensaje(resultado) {
 }
 
 function resultadoFinal(resultadoFinal) {
-  let reinicio = document.getElementById("reiniciar");
   reinicio.style.display = "block";
 
-  let sectionMensajes = document.getElementById("mensajes");
   let parrafo = document.createElement("p");
 
   parrafo.innerHTML = "Juego Terminado " + resultadoFinal;
@@ -164,13 +161,10 @@ function resultadoFinal(resultadoFinal) {
 }
 
 function reiniciarJuego() {
-  let botonFuego = document.getElementById("boton-fuego");
   botonFuego.disabled = true;
 
-  let botonAgua = document.getElementById("boton-agua");
   botonAgua.disabled = true;
 
-  let botonTierra = document.getElementById("boton-tierra");
   botonTierra.disabled = true;
 }
 
