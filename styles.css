@@ -10,6 +10,15 @@ body {
   align-items: center;
 }
 
+#mensajes {
+  width: 250px;
+  background-color: blue;
+  height: 150px;
+  border-radius: 20px;
+  justify-content: center;
+  align-content: center;
+  margin: 20px;
+}
 .Mascotas {
   display: flex;
   justify-content: center;
